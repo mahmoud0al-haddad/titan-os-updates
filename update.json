@@ -19,10 +19,11 @@
   {
    "from": "V2.6.6",
    "to": "V2.6.7",
-   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/813536986",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/814033966",
    "size": 735472,
    "sha256": "6b2ab9226ee7ced990bb42f1a07cd50611166e07bd7d9528ac40d66b90366100",
-   "notes": "• رسالة «تم التحديث بنجاح» تظهر فور تشغيل الجهاز بعد التحديث"
+   "notes": "• رسالة «تم التحديث بنجاح» تظهر فور تشغيل الجهاز بعد التحديث",
+   "mirror": "files/TITAN_OS_update_V2.6.6_to_V2.6.7.zip"
   }
  ]
 }
