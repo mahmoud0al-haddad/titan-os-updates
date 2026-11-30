@@ -15,6 +15,14 @@
    "size": 39712,
    "sha256": "b0e04d9d02c95bdd6c6c865f38a675c2b1f446f909103c69df0b84b352e4349a",
    "notes": "• إصلاح: بطاقة الذاكرة وألعابها تبقى ظاهرة دائمًا بعد أي تحديث للنظام"
+  },
+  {
+   "from": "V2.6.6",
+   "to": "V2.6.7",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/813536986",
+   "size": 735472,
+   "sha256": "6b2ab9226ee7ced990bb42f1a07cd50611166e07bd7d9528ac40d66b90366100",
+   "notes": "• رسالة «تم التحديث بنجاح» تظهر فور تشغيل الجهاز بعد التحديث"
   }
  ]
 }
