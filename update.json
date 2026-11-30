@@ -3,10 +3,10 @@
   {
    "from": "V2.6.4",
    "to": "V2.6.5",
-   "file": "https://github.com/mahmoud0al-haddad/titan-os-updates/releases/download/V2.6.5/TITAN_OS_update_V2.6.4_to_V2.6.5.zip",
-   "size": 780232,
-   "sha256": "a638f48c996d40246789575f0efc157bc374ac4fff7bca9f3251cca4a3a4fd22",
-   "notes": "• التحديثات صارت تنزل من الإنترنت (GitHub) من أي مكان، بدون كمبيوتر\n• إزالة محاكي ePSXe نهائيًا: ألعاب بلايستيشن 1 على RetroArch"
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/813487626",
+   "size": 796559,
+   "sha256": "b9c3d7d3a8638f5f22b28ebcfe1b64694fe66bd4527cb7ef972adf90193e5d56",
+   "notes": "• التحديثات صارت تنزل من الإنترنت (GitHub) من أي مكان، بدون كمبيوتر\n• ريموت الموبايل: تبويب «تحديث» لفحص التحديثات وتثبيتها بضغطة\n• إزالة محاكي ePSXe نهائيًا: ألعاب بلايستيشن 1 على RetroArch"
   }
  ]
 }
