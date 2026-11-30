@@ -33,6 +33,15 @@
    "sha256": "f4be82469575868c299dbc2372951cfc0558b493dfc71c7a03d16a442ead1f63",
    "notes": "• التحديثات تصل حتى لو كانت الشبكة تحجب GitHub (طريق احتياطي)\n• شاشة التحديث تشرح سبب المشكلة بوضوح إن تعذّر الاتصال",
    "mirror": "files/TITAN_OS_update_V2.6.7_to_V2.6.8.zip"
+  },
+  {
+   "from": "V2.6.8",
+   "to": "V2.6.9",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/814063457",
+   "size": 735472,
+   "sha256": "6233606e0f8c40fae07194df4da44fe21ee12fb28224d78e0d0107bf7af3950b",
+   "notes": "• الواي فاي: قائمة «الشبكات المحفوظة» مع حذف الشبكة أو تغيير كلمة سرها بضغطة، حتى لا يتصل الجهاز بشبكة لا تريدها",
+   "mirror": "files/TITAN_OS_update_V2.6.8_to_V2.6.9.zip"
   }
  ]
 }
