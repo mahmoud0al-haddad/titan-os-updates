@@ -42,6 +42,15 @@
    "sha256": "6233606e0f8c40fae07194df4da44fe21ee12fb28224d78e0d0107bf7af3950b",
    "notes": "• الواي فاي: قائمة «الشبكات المحفوظة» مع حذف الشبكة أو تغيير كلمة سرها بضغطة، حتى لا يتصل الجهاز بشبكة لا تريدها",
    "mirror": "files/TITAN_OS_update_V2.6.8_to_V2.6.9.zip"
+  },
+  {
+   "from": "V2.6.9",
+   "to": "V2.7.0",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/833762157",
+   "size": 55908,
+   "sha256": "087cbedc1ff7f406c7850c5d2c3f78c30977007d5c8734cf0e531d4e8dec10f5",
+   "notes": "• الساعة والتاريخ: لا يرجعان لتاريخ قديم بعد فصل الكهرباء، ويُضبطان تلقائيًا أول ما يتصل الجهاز بالإنترنت",
+   "mirror": "files/TITAN_OS_update_V2.6.9_to_V2.7.0.zip"
   }
  ]
 }
