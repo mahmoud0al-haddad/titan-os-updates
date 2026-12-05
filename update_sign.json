@@ -1,11 +1,11 @@
 {
  "updates": [],
  "app": {
-  "version": 4,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838612473",
-  "size": 291413,
-  "sha256": "f02ea31992023344671fb2c33122fbdf856378a7a7a6391e605b0fde95b4931f",
-  "notes": "ملء الشاشة، الصوت على الآخر، فحص الفيديو عند الرفع",
-  "mirror": "files/TitanViewer_4.apk"
+  "version": 6,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838671574",
+  "size": 303761,
+  "sha256": "12bcf645601405edc5c9d8dafc721f3ca471de7f04d359c83cad40daffb0c586",
+  "notes": "صفحة إدارة احترافية، إعداد الواي فاي من الجوال، تحديث يومي",
+  "mirror": "files/TitanViewer_6.apk"
  }
 }
