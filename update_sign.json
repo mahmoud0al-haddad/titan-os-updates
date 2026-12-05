@@ -1,11 +1,11 @@
 {
  "updates": [],
  "app": {
-  "version": 2,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838597561",
+  "version": 3,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838605011",
   "size": 287317,
-  "sha256": "069f6ce1d89b2bf644c259b3055b99a1830462fc3444a2f929859fd659040e7f",
-  "notes": "تحسين قراءة رقم نسخة النظام",
-  "mirror": "files/TitanViewer_2.apk"
+  "sha256": "6d79a298a0f09d5bd9c1207b14d769cc9096242df649dbe277bc73d189c7aa55",
+  "notes": "صورة المحل: تظهر بدل شاشة TITAN عندما لا توجد إعلانات",
+  "mirror": "files/TitanViewer_3.apk"
  }
 }
