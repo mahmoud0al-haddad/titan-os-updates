@@ -3,9 +3,9 @@
   {
    "from": "V1.0.0",
    "to": "V1.0.1",
-   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/837433087",
-   "size": 23367,
-   "sha256": "2791ccc5cefad5834ae898586dadd061b4643b70b8242a96fb00532feb2b3604",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/837779076",
+   "size": 23369,
+   "sha256": "f09b870afa2e4761b3e5c360f8c9172103b32a5b4409324698034abecc7b97f6",
    "notes": "تحديث تجريبي صغير لفحص نظام التحديثات في جهاز HK1.\nلا يغيّر شيئًا غير رقم النسخة.",
    "mirror": "files/TITAN_HK1_V1.0.0_to_V1.0.1.zip"
   }
