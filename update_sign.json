@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 10,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838734247",
+  "version": 11,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838740527",
   "size": 311953,
-  "sha256": "9a58d42cac856f6842be1ce4c0e31e65e92335b3c210434ab54c113c9ec22ae7",
-  "notes": "لوحة جديدة بقسمين: الإعلانات والإعدادات. بحث عن شبكات الواي فاي واتصال مع رسالة واضحة إذا كانت كلمة السر خطأ. زر فورمات. ما الجديد يعرض آخر تحديث فقط.",
-  "mirror": "files/TitanViewer_10.apk"
+  "sha256": "1b0afec0e9c9247f0f24bd923aa9362558b0812b9d18af38a30a8992df920710",
+  "notes": "تحسينات في الاتصال بالواي فاي",
+  "mirror": "files/TitanViewer_11.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 11,
+   "date": "2026-12-06",
+   "notes": "تحسينات في الاتصال بالواي فاي"
+  },
   {
    "kind": "app",
    "version": 10,
