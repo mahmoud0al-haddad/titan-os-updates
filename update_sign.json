@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 8,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838693138",
-  "size": 307857,
-  "sha256": "0edd033d298874e33def2bf8be1ee095b5fd02bdaa054d83219429d4382af310",
-  "notes": "معالج إعداد جديد: اسم الشركة ثم صورتها ثم الواي فاي ثم التحديثات. حركة فيديو أنعم (الشاشة على 60 إطارًا). عرض ما الجديد في كل تحديث.",
-  "mirror": "files/TitanViewer_8.apk"
+  "version": 9,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838709662",
+  "size": 311953,
+  "sha256": "dd364b9a98c0082e07c07c062f521d2148390fc1ba3b86f6308fad60db275bcc",
+  "notes": "الصور تظهر كاملة بدون قص (الطولية طولية والعرضية عرضية) مع خلفية ناعمة من نفس الصورة",
+  "mirror": "files/TitanViewer_9.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 9,
+   "date": "2026-12-06",
+   "notes": "الصور تظهر كاملة بدون قص (الطولية طولية والعرضية عرضية) مع خلفية ناعمة من نفس الصورة"
+  },
   {
    "kind": "app",
    "version": 8,
