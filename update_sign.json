@@ -1,0 +1,11 @@
+{
+ "updates": [],
+ "app": {
+  "version": 2,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838597561",
+  "size": 287317,
+  "sha256": "069f6ce1d89b2bf644c259b3055b99a1830462fc3444a2f929859fd659040e7f",
+  "notes": "تحسين قراءة رقم نسخة النظام",
+  "mirror": "files/TitanViewer_2.apk"
+ }
+}
