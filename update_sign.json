@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 26,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839311822",
+  "version": 27,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839322664",
   "size": 328337,
-  "sha256": "39f48d1d27004c1d3c974cd0b2c0357bc987eee95a21c0292c3d1cf007fcb47d",
-  "notes": "الإعداد من التلفزيون بالريموت: اختيار واي فاي (قائمة الشبكات ولوحة مفاتيح) أو كيبل",
-  "mirror": "files/TitanViewer_26.apk"
+  "sha256": "5c38dca0cab5d269db8baf4764a9236d62eb0f960747eb0e74cadf509e62e479",
+  "notes": "إصلاح: شاشة الإعداد تظهر عند فصل الكيبل (كان الجهاز يظن أنه ما زال متصلًا)",
+  "mirror": "files/TitanViewer_27.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 27,
+   "date": "2026-12-06",
+   "notes": "إصلاح: شاشة الإعداد تظهر عند فصل الكيبل (كان الجهاز يظن أنه ما زال متصلًا)"
+  },
   {
    "kind": "app",
    "version": 26,
@@ -92,12 +98,6 @@
    "version": 14,
    "date": "2026-12-06",
    "notes": "إذا تعذّر فحص التحديثات (لا إنترنت) يعيد المحاولة بعد 5 دقائق"
-  },
-  {
-   "kind": "app",
-   "version": 13,
-   "date": "2026-12-06",
-   "notes": "رسالة أدق عند خطأ كلمة سر الواي فاي"
   }
  ],
  "sysupdates": [
