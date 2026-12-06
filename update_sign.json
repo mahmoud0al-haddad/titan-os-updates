@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 14,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838769044",
+  "version": 15,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838780883",
   "size": 316049,
-  "sha256": "90a8c9be5d3802101b336f1e6953da8d11bb88ff2b0b39594e9c7b99f453d5b6",
-  "notes": "إذا تعذّر فحص التحديثات (لا إنترنت) يعيد المحاولة بعد 5 دقائق",
-  "mirror": "files/TitanViewer_14.apk"
+  "sha256": "b74072753f6f2b9e3f3c53c08f845a5afe9acbea4afa1e335a339ca119a9ea94",
+  "notes": "عنوان لوحة الإدارة يظهر على الشاشة دقيقة كلما تغيّر (مثل فصل الكيبل والانتقال للواي فاي)، والصفحة تعرض عنوان الكيبل والواي فاي معًا",
+  "mirror": "files/TitanViewer_15.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 15,
+   "date": "2026-12-06",
+   "notes": "عنوان لوحة الإدارة يظهر على الشاشة دقيقة كلما تغيّر (مثل فصل الكيبل والانتقال للواي فاي)، والصفحة تعرض عنوان الكيبل والواي فاي معًا"
+  },
   {
    "kind": "app",
    "version": 14,
