@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 29,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839354922",
-  "size": 328337,
-  "sha256": "dd5e4f24a0c96c5c85d283a588a792754ef616a055f4fa7da6353f763c7ba482",
-  "notes": "إصلاح خدمة النظام (كانت تتوقف)، وشاشة واي فاي/كيبل تظهر فورًا عند انقطاع الإنترنت",
-  "mirror": "files/TitanViewer_29.apk"
+  "version": 30,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/840932809",
+  "size": 340625,
+  "sha256": "bb5952fc74494217fc774a0a994ddee78047ae4b09c8446801ec81e729bb5f0c",
+  "notes": "شكل شاشة جديد: عمود جانبي فيه الساعة والتاريخ الهجري والطقس وأوقات الصلاة، وشريط عروض، وعرض بعدّاد تنازلي، وإيقاف الإعلانات وقت الصلاة. كلها من الإعدادات ← شكل الشاشة",
+  "mirror": "files/TitanViewer_30.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 30,
+   "date": "2026-12-06",
+   "notes": "شكل شاشة جديد: عمود جانبي فيه الساعة والتاريخ الهجري والطقس وأوقات الصلاة، وشريط عروض، وعرض بعدّاد تنازلي، وإيقاف الإعلانات وقت الصلاة. كلها من الإعدادات ← شكل الشاشة"
+  },
   {
    "kind": "app",
    "version": 29,
@@ -92,12 +98,6 @@
    "version": 17,
    "date": "2026-12-06",
    "notes": "أداة فحص: لقطة شاشة عن بعد"
-  },
-  {
-   "kind": "app",
-   "version": 16,
-   "date": "2026-12-06",
-   "notes": "إصلاح الدخول لوضع تثبيت تحديثات النظام والفورمات"
   }
  ],
  "sysupdates": [
