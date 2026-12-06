@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 21,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839161378",
+  "version": 22,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839195285",
   "size": 316049,
-  "sha256": "416b4c1bf970b9fefa81efa79c6e76aedac69673cc5169467c1a6b8c716c559f",
-  "notes": "عنوان لوحة الإدارة صار مخفيًا عن الشاشة، ويمكن إظهاره من الإعدادات ← العرض",
-  "mirror": "files/TitanViewer_21.apk"
+  "sha256": "1ac7e28b82d9d824428070a7e3b949ca6f8a384d1ff4aaf78acdce49066c20f3",
+  "notes": "حماية: تحديث النظام عبر الاسترداد موقوف مؤقتًا حتى لا يعلق الجهاز",
+  "mirror": "files/TitanViewer_22.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 22,
+   "date": "2026-12-06",
+   "notes": "حماية: تحديث النظام عبر الاسترداد موقوف مؤقتًا حتى لا يعلق الجهاز"
+  },
   {
    "kind": "app",
    "version": 21,
