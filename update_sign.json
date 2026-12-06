@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 11,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838740527",
-  "size": 311953,
-  "sha256": "1b0afec0e9c9247f0f24bd923aa9362558b0812b9d18af38a30a8992df920710",
-  "notes": "تحسينات في الاتصال بالواي فاي",
-  "mirror": "files/TitanViewer_11.apk"
+  "version": 12,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838746904",
+  "size": 316049,
+  "sha256": "950837b17014c7ae5d86ad63092e39fe67d0434fa457bdd3d92b81a19e13ce57",
+  "notes": "إصلاح الاتصال بالواي فاي حتى لو كان الكيبل موصولًا",
+  "mirror": "files/TitanViewer_12.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 12,
+   "date": "2026-12-06",
+   "notes": "إصلاح الاتصال بالواي فاي حتى لو كان الكيبل موصولًا"
+  },
   {
    "kind": "app",
    "version": 11,
