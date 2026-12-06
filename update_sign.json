@@ -1,5 +1,15 @@
 {
- "updates": [],
+ "updates": [
+  {
+   "from": "V1.1",
+   "to": "V1.2",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839164707",
+   "size": 3152265,
+   "sha256": "ff037bb4e90dcadc41fdfab55f57f372cefffff1ca2328fe262e2bb493f86bdc",
+   "notes": "نظام V1.2: آخر نسخة من التطبيق (21) مدمجة في النظام، وتحديث النظام صار يرجع للنظام وحده بعد التثبيت",
+   "mirror": "files/TITAN_Viewer_V1.1_to_V1.2.zip"
+  }
+ ],
  "app": {
   "version": 21,
   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839161378",
