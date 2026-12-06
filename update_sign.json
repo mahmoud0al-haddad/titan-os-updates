@@ -11,14 +11,20 @@
   }
  ],
  "app": {
-  "version": 19,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838911174",
+  "version": 20,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839154392",
   "size": 316049,
-  "sha256": "b838bccbb85284f15e959012c2173a236dae925556ac9a933dc0b41603bc7e65",
-  "notes": "حماية تحديثات النظام: الفشل يُحسب لكل حزمة",
-  "mirror": "files/TitanViewer_19.apk"
+  "sha256": "5e09e0ec10297ea24e04ef411c396f33742134b8c9b8c08376506358bbf89687",
+  "notes": "إصلاح زر الفورمات: يمسح كل شيء من داخل النظام بدون الدخول للاسترداد، وحماية تمسح أي أمر استرداد عالق عند الإقلاع",
+  "mirror": "files/TitanViewer_20.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 20,
+   "date": "2026-12-06",
+   "notes": "إصلاح زر الفورمات: يمسح كل شيء من داخل النظام بدون الدخول للاسترداد، وحماية تمسح أي أمر استرداد عالق عند الإقلاع"
+  },
   {
    "kind": "app",
    "version": 19,
