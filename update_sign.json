@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 22,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839195285",
+  "version": 23,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839236052",
   "size": 316049,
-  "sha256": "1ac7e28b82d9d824428070a7e3b949ca6f8a384d1ff4aaf78acdce49066c20f3",
-  "notes": "حماية: تحديث النظام عبر الاسترداد موقوف مؤقتًا حتى لا يعلق الجهاز",
-  "mirror": "files/TitanViewer_22.apk"
+  "sha256": "b136be23a70b592a8fcf4d6c95064e4b8341b372393d489aef0475d5e080cc50",
+  "notes": "تجهيز تحديث النظام من داخله (بدون ريكفري): تجربة كتابة آمنة",
+  "mirror": "files/TitanViewer_23.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 23,
+   "date": "2026-12-06",
+   "notes": "تجهيز تحديث النظام من داخله (بدون ريكفري): تجربة كتابة آمنة"
+  },
   {
    "kind": "app",
    "version": 22,
@@ -92,12 +98,6 @@
    "version": 9,
    "date": "2026-12-06",
    "notes": "الصور تظهر كاملة بدون قص (الطولية طولية والعرضية عرضية) مع خلفية ناعمة من نفس الصورة"
-  },
-  {
-   "kind": "app",
-   "version": 8,
-   "date": "2026-12-06",
-   "notes": "معالج إعداد جديد: اسم الشركة ثم صورتها ثم الواي فاي ثم التحديثات. حركة فيديو أنعم (الشاشة على 60 إطارًا). عرض ما الجديد في كل تحديث."
   }
  ]
 }
