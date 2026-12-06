@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 27,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839322664",
+  "version": 28,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839327322",
   "size": 328337,
-  "sha256": "5c38dca0cab5d269db8baf4764a9236d62eb0f960747eb0e74cadf509e62e479",
-  "notes": "إصلاح: شاشة الإعداد تظهر عند فصل الكيبل (كان الجهاز يظن أنه ما زال متصلًا)",
-  "mirror": "files/TitanViewer_27.apk"
+  "sha256": "f687e66e3a584d16f169f29f84059a8fe40ae632be3b242e34664baabc0bead5",
+  "notes": "أول تشغيل بعد الفورمات: شاشة اختيار فورية — واي فاي (بالريموت) أو كيبل",
+  "mirror": "files/TitanViewer_28.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 28,
+   "date": "2026-12-06",
+   "notes": "أول تشغيل بعد الفورمات: شاشة اختيار فورية — واي فاي (بالريموت) أو كيبل"
+  },
   {
    "kind": "app",
    "version": 27,
@@ -92,12 +98,6 @@
    "version": 15,
    "date": "2026-12-06",
    "notes": "عنوان لوحة الإدارة يظهر على الشاشة دقيقة كلما تغيّر (مثل فصل الكيبل والانتقال للواي فاي)، والصفحة تعرض عنوان الكيبل والواي فاي معًا"
-  },
-  {
-   "kind": "app",
-   "version": 14,
-   "date": "2026-12-06",
-   "notes": "إذا تعذّر فحص التحديثات (لا إنترنت) يعيد المحاولة بعد 5 دقائق"
   }
  ],
  "sysupdates": [
