@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 24,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839254756",
+  "version": 25,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839292325",
   "size": 320145,
-  "sha256": "9eaf3c534e5ad0000d3916c7298edb5f74c2bc58fb742b0b98d434ca4ec0d931",
-  "notes": "تحديث النظام صار من داخله بدون ريكفري (آمن: يفحص كل ملف ويرجّع النسخة القديمة عند أي خطأ)",
-  "mirror": "files/TitanViewer_24.apk"
+  "sha256": "8f3ff8c07f7a35be902f7d11a0fdee44a1f0ebd3536f428f90aa7017de7f95be",
+  "notes": "تصميم جديد «غرافيت»: رمادي فحمي فخم مع زجاج خفيف للشاشة ولوحة الإدارة",
+  "mirror": "files/TitanViewer_25.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 25,
+   "date": "2026-12-06",
+   "notes": "تصميم جديد «غرافيت»: رمادي فحمي فخم مع زجاج خفيف للشاشة ولوحة الإدارة"
+  },
   {
    "kind": "system",
    "version": "V1.2",
@@ -92,12 +98,6 @@
    "version": 12,
    "date": "2026-12-06",
    "notes": "إصلاح الاتصال بالواي فاي حتى لو كان الكيبل موصولًا"
-  },
-  {
-   "kind": "app",
-   "version": 11,
-   "date": "2026-12-06",
-   "notes": "تحسينات في الاتصال بالواي فاي"
   }
  ],
  "sysupdates": [
