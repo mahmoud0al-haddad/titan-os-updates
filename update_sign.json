@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 25,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839292325",
-  "size": 320145,
-  "sha256": "8f3ff8c07f7a35be902f7d11a0fdee44a1f0ebd3536f428f90aa7017de7f95be",
-  "notes": "تصميم جديد «غرافيت»: رمادي فحمي فخم مع زجاج خفيف للشاشة ولوحة الإدارة",
-  "mirror": "files/TitanViewer_25.apk"
+  "version": 26,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839311822",
+  "size": 328337,
+  "sha256": "39f48d1d27004c1d3c974cd0b2c0357bc987eee95a21c0292c3d1cf007fcb47d",
+  "notes": "الإعداد من التلفزيون بالريموت: اختيار واي فاي (قائمة الشبكات ولوحة مفاتيح) أو كيبل",
+  "mirror": "files/TitanViewer_26.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 26,
+   "date": "2026-12-06",
+   "notes": "الإعداد من التلفزيون بالريموت: اختيار واي فاي (قائمة الشبكات ولوحة مفاتيح) أو كيبل"
+  },
   {
    "kind": "app",
    "version": 25,
@@ -92,12 +98,6 @@
    "version": 13,
    "date": "2026-12-06",
    "notes": "رسالة أدق عند خطأ كلمة سر الواي فاي"
-  },
-  {
-   "kind": "app",
-   "version": 12,
-   "date": "2026-12-06",
-   "notes": "إصلاح الاتصال بالواي فاي حتى لو كان الكيبل موصولًا"
   }
  ],
  "sysupdates": [
