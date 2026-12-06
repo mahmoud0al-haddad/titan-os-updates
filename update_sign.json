@@ -10,6 +10,12 @@
  },
  "history": [
   {
+   "kind": "system",
+   "version": "V1.2",
+   "date": "2026-12-06",
+   "notes": "نظام V1.2: أول تحديث للنظام من داخله بدون ريكفري"
+  },
+  {
    "kind": "app",
    "version": 24,
    "date": "2026-12-06",
@@ -92,12 +98,17 @@
    "version": 11,
    "date": "2026-12-06",
    "notes": "تحسينات في الاتصال بالواي فاي"
-  },
+  }
+ ],
+ "sysupdates": [
   {
-   "kind": "app",
-   "version": 10,
-   "date": "2026-12-06",
-   "notes": "لوحة جديدة بقسمين: الإعلانات والإعدادات. بحث عن شبكات الواي فاي واتصال مع رسالة واضحة إذا كانت كلمة السر خطأ. زر فورمات. ما الجديد يعرض آخر تحديث فقط."
+   "from": "V1.1",
+   "to": "V1.2",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/839256703",
+   "size": 3021,
+   "sha256": "b9064ea1162c923ef59f1a73ce7ab3ab7afce039e42eea345812116a77413c59",
+   "notes": "نظام V1.2: أول تحديث للنظام من داخله بدون ريكفري",
+   "mirror": "files/TITAN_Viewer_sys_V1.1_to_V1.2.zip"
   }
  ]
 }
