@@ -1,14 +1,20 @@
 {
  "updates": [],
  "app": {
-  "version": 12,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838746904",
+  "version": 13,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838749514",
   "size": 316049,
-  "sha256": "950837b17014c7ae5d86ad63092e39fe67d0434fa457bdd3d92b81a19e13ce57",
-  "notes": "إصلاح الاتصال بالواي فاي حتى لو كان الكيبل موصولًا",
-  "mirror": "files/TitanViewer_12.apk"
+  "sha256": "5dcaeb836999d201a93b26e8268e2eee770e72b42ade276d1a8bbfba38f1c357",
+  "notes": "رسالة أدق عند خطأ كلمة سر الواي فاي",
+  "mirror": "files/TitanViewer_13.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 13,
+   "date": "2026-12-06",
+   "notes": "رسالة أدق عند خطأ كلمة سر الواي فاي"
+  },
   {
    "kind": "app",
    "version": 12,
