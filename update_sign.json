@@ -3,9 +3,9 @@
   {
    "from": "V1.0",
    "to": "V1.1",
-   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838785264",
-   "size": 4201214,
-   "sha256": "7a1201f9c304eda05ff3fb347c11d3a4fcb763640516aa193a6c42382f322473",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/838912332",
+   "size": 4200930,
+   "sha256": "05ae81e66e86f9408c330d4ea868443205f9a3f69146a31d2d6b41fec452babd",
    "notes": "نظام V1.1: آخر نسخة من التطبيق مدمجة في النظام (بعد الفورمات يقلع الجهاز بأحدث نسخة مباشرة)",
    "mirror": "files/TITAN_Viewer_V1.0_to_V1.1.zip"
   }
