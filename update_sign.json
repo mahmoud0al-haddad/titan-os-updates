@@ -17,6 +17,15 @@
    "sha256": "516f60a5a5fbe3bbdac6ee69107726051b54880200ebd87407a1d21b46fbcaf3",
    "notes": "تحديث رسمي للنظام: شاشة واضحة أثناء التحديث",
    "mirror": "files/TITAN_Viewer_T95_V1.4_to_V1.5.zip"
+  },
+  {
+   "from": "T95-V1.5",
+   "to": "T95-V1.6",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/908041233",
+   "size": 10823,
+   "sha256": "a9800899acd8b728087a2acc69c5727bf56890e5339dbb2ad8b707bb5252919f",
+   "notes": "تحديث رسمي للنظام: تحسينات في الأداء والثبات",
+   "mirror": "files/TITAN_Viewer_T95_V1.5_to_V1.6.zip"
   }
  ],
  "app": {
@@ -28,6 +37,12 @@
   "mirror": "files/TitanViewer_30.apk"
  },
  "history": [
+  {
+   "kind": "system",
+   "version": "T95-V1.6",
+   "date": "2026-12-20",
+   "notes": "تحديث رسمي للنظام: تحسينات في الأداء والثبات"
+  },
   {
    "kind": "system",
    "version": "T95-V1.5",
@@ -111,12 +126,6 @@
    "version": 23,
    "date": "2026-12-06",
    "notes": "تجهيز تحديث النظام من داخله (بدون ريكفري): تجربة كتابة آمنة"
-  },
-  {
-   "kind": "app",
-   "version": 22,
-   "date": "2026-12-06",
-   "notes": "حماية: تحديث النظام عبر الاسترداد موقوف مؤقتًا حتى لا يعلق الجهاز"
   }
  ],
  "sysupdates": [
