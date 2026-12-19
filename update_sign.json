@@ -1,5 +1,15 @@
 {
- "updates": [],
+ "updates": [
+  {
+   "from": "T95-V1.3",
+   "to": "T95-V1.4",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/908000693",
+   "size": 10824,
+   "sha256": "d45972efb3c233cdecd8699030bd7f0184af5ab8d56f457e34157407b6a5840c",
+   "notes": "تحديث رسمي كامل للنظام مع تحسينات في الثبات",
+   "mirror": "files/TITAN_Viewer_T95_V1.3_to_V1.4.zip"
+  }
+ ],
  "app": {
   "version": 30,
   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/840932809",
@@ -9,6 +19,12 @@
   "mirror": "files/TitanViewer_30.apk"
  },
  "history": [
+  {
+   "kind": "system",
+   "version": "T95-V1.4",
+   "date": "2026-12-20",
+   "notes": "تحديث رسمي كامل للنظام مع تحسينات في الثبات"
+  },
   {
    "kind": "system",
    "version": "T95-V1.3",
@@ -92,12 +108,6 @@
    "version": 21,
    "date": "2026-12-06",
    "notes": "عنوان لوحة الإدارة صار مخفيًا عن الشاشة، ويمكن إظهاره من الإعدادات ← العرض"
-  },
-  {
-   "kind": "app",
-   "version": 20,
-   "date": "2026-12-06",
-   "notes": "إصلاح زر الفورمات: يمسح كل شيء من داخل النظام بدون الدخول للاسترداد، وحماية تمسح أي أمر استرداد عالق عند الإقلاع"
   }
  ],
  "sysupdates": [
