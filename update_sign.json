@@ -11,6 +11,12 @@
  "history": [
   {
    "kind": "system",
+   "version": "T95-V1.2",
+   "date": "2026-12-19",
+   "notes": "نظام T95-V1.2: تجربة التحديث الثانية"
+  },
+  {
+   "kind": "system",
    "version": "T95-V1.1",
    "date": "2026-12-19",
    "notes": "نظام T95-V1.1: أول تحديث نظام لأجهزة T95 عبر الإنترنت"
@@ -92,12 +98,6 @@
    "version": 19,
    "date": "2026-12-06",
    "notes": "حماية تحديثات النظام: الفشل يُحسب لكل حزمة"
-  },
-  {
-   "kind": "app",
-   "version": 18,
-   "date": "2026-12-06",
-   "notes": "تجهيز تحديث النظام"
   }
  ],
  "sysupdates": [
@@ -118,6 +118,15 @@
    "sha256": "300246307d9c6411c7d4528939d102f5a04c44f0a0d9f0cdc8b5621d4c1c1c84",
    "notes": "نظام T95-V1.1: أول تحديث نظام لأجهزة T95 عبر الإنترنت",
    "mirror": "files/TITAN_Viewer_sys_T95-V1.0_to_T95-V1.1.zip"
+  },
+  {
+   "from": "T95-V1.1",
+   "to": "T95-V1.2",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/906109195",
+   "size": 1510,
+   "sha256": "7ef42cbc4875549871f9c8a106e9b1a0514099bff9e055e4b7e18f994668b89a",
+   "notes": "نظام T95-V1.2: تجربة التحديث الثانية",
+   "mirror": "files/TITAN_Viewer_sys_T95-V1.1_to_T95-V1.2.zip"
   }
  ]
 }
