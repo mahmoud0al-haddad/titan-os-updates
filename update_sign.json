@@ -8,6 +8,15 @@
    "sha256": "d45972efb3c233cdecd8699030bd7f0184af5ab8d56f457e34157407b6a5840c",
    "notes": "تحديث رسمي كامل للنظام مع تحسينات في الثبات",
    "mirror": "files/TITAN_Viewer_T95_V1.3_to_V1.4.zip"
+  },
+  {
+   "from": "T95-V1.4",
+   "to": "T95-V1.5",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/908033873",
+   "size": 10824,
+   "sha256": "516f60a5a5fbe3bbdac6ee69107726051b54880200ebd87407a1d21b46fbcaf3",
+   "notes": "تحديث رسمي للنظام: شاشة واضحة أثناء التحديث",
+   "mirror": "files/TITAN_Viewer_T95_V1.4_to_V1.5.zip"
   }
  ],
  "app": {
@@ -19,6 +28,12 @@
   "mirror": "files/TitanViewer_30.apk"
  },
  "history": [
+  {
+   "kind": "system",
+   "version": "T95-V1.5",
+   "date": "2026-12-20",
+   "notes": "تحديث رسمي للنظام: شاشة واضحة أثناء التحديث"
+  },
   {
    "kind": "system",
    "version": "T95-V1.4",
@@ -102,12 +117,6 @@
    "version": 22,
    "date": "2026-12-06",
    "notes": "حماية: تحديث النظام عبر الاسترداد موقوف مؤقتًا حتى لا يعلق الجهاز"
-  },
-  {
-   "kind": "app",
-   "version": 21,
-   "date": "2026-12-06",
-   "notes": "عنوان لوحة الإدارة صار مخفيًا عن الشاشة، ويمكن إظهاره من الإعدادات ← العرض"
   }
  ],
  "sysupdates": [
