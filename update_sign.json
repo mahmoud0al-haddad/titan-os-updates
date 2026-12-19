@@ -26,6 +26,15 @@
    "sha256": "a9800899acd8b728087a2acc69c5727bf56890e5339dbb2ad8b707bb5252919f",
    "notes": "تحديث رسمي للنظام: تحسينات في الأداء والثبات",
    "mirror": "files/TITAN_Viewer_T95_V1.5_to_V1.6.zip"
+  },
+  {
+   "from": "T95-V1.6",
+   "to": "T95-V1.7",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/908064685",
+   "size": 10825,
+   "sha256": "58189753d9c031d347cb36a98e9c73e8e8c0481241313d5da6c50a25cc01dea5",
+   "notes": "تحديث رسمي للنظام: تحسينات في الأداء والثبات",
+   "mirror": "files/TITAN_Viewer_T95_V1.6_to_V1.7.zip"
   }
  ],
  "app": {
@@ -37,6 +46,12 @@
   "mirror": "files/TitanViewer_30.apk"
  },
  "history": [
+  {
+   "kind": "system",
+   "version": "T95-V1.7",
+   "date": "2026-12-20",
+   "notes": "تحديث رسمي للنظام: تحسينات في الأداء والثبات"
+  },
   {
    "kind": "system",
    "version": "T95-V1.6",
@@ -120,12 +135,6 @@
    "version": 24,
    "date": "2026-12-06",
    "notes": "تحديث النظام صار من داخله بدون ريكفري (آمن: يفحص كل ملف ويرجّع النسخة القديمة عند أي خطأ)"
-  },
-  {
-   "kind": "app",
-   "version": 23,
-   "date": "2026-12-06",
-   "notes": "تجهيز تحديث النظام من داخله (بدون ريكفري): تجربة كتابة آمنة"
   }
  ],
  "sysupdates": [
