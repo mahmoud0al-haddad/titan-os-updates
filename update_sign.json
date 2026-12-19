@@ -10,6 +10,12 @@
  },
  "history": [
   {
+   "kind": "system",
+   "version": "T95-V1.1",
+   "date": "2026-12-19",
+   "notes": "نظام T95-V1.1: أول تحديث نظام لأجهزة T95 عبر الإنترنت"
+  },
+  {
    "kind": "app",
    "version": 30,
    "date": "2026-12-06",
@@ -92,12 +98,6 @@
    "version": 18,
    "date": "2026-12-06",
    "notes": "تجهيز تحديث النظام"
-  },
-  {
-   "kind": "app",
-   "version": 17,
-   "date": "2026-12-06",
-   "notes": "أداة فحص: لقطة شاشة عن بعد"
   }
  ],
  "sysupdates": [
@@ -109,6 +109,15 @@
    "sha256": "b9064ea1162c923ef59f1a73ce7ab3ab7afce039e42eea345812116a77413c59",
    "notes": "نظام V1.2: أول تحديث للنظام من داخله بدون ريكفري",
    "mirror": "files/TITAN_Viewer_sys_V1.1_to_V1.2.zip"
+  },
+  {
+   "from": "T95-V1.0",
+   "to": "T95-V1.1",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/906081892",
+   "size": 1510,
+   "sha256": "300246307d9c6411c7d4528939d102f5a04c44f0a0d9f0cdc8b5621d4c1c1c84",
+   "notes": "نظام T95-V1.1: أول تحديث نظام لأجهزة T95 عبر الإنترنت",
+   "mirror": "files/TITAN_Viewer_sys_T95-V1.0_to_T95-V1.1.zip"
   }
  ]
 }
