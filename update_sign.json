@@ -11,6 +11,12 @@
  "history": [
   {
    "kind": "system",
+   "version": "T95-V1.3",
+   "date": "2026-12-19",
+   "notes": "تحسينات في ثبات الشاشة وسرعة الإقلاع"
+  },
+  {
+   "kind": "system",
    "version": "T95-V1.2",
    "date": "2026-12-19",
    "notes": "نظام T95-V1.2: تجربة التحديث الثانية"
@@ -92,12 +98,6 @@
    "version": 20,
    "date": "2026-12-06",
    "notes": "إصلاح زر الفورمات: يمسح كل شيء من داخل النظام بدون الدخول للاسترداد، وحماية تمسح أي أمر استرداد عالق عند الإقلاع"
-  },
-  {
-   "kind": "app",
-   "version": 19,
-   "date": "2026-12-06",
-   "notes": "حماية تحديثات النظام: الفشل يُحسب لكل حزمة"
   }
  ],
  "sysupdates": [
@@ -127,6 +127,15 @@
    "sha256": "7ef42cbc4875549871f9c8a106e9b1a0514099bff9e055e4b7e18f994668b89a",
    "notes": "نظام T95-V1.2: تجربة التحديث الثانية",
    "mirror": "files/TITAN_Viewer_sys_T95-V1.1_to_T95-V1.2.zip"
+  },
+  {
+   "from": "T95-V1.2",
+   "to": "T95-V1.3",
+   "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/906177926",
+   "size": 1508,
+   "sha256": "f009ff72d7d0bc0b40c21acd733c782f50c215e0329cdb85f3ba3e19a5139665",
+   "notes": "تحسينات في ثبات الشاشة وسرعة الإقلاع",
+   "mirror": "files/TITAN_Viewer_sys_T95-V1.2_to_T95-V1.3.zip"
   }
  ]
 }
