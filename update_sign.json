@@ -38,14 +38,20 @@
   }
  ],
  "app": {
-  "version": 92,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/921185920",
-  "size": 521070,
-  "sha256": "e4f346144822d5e0acb2f0244042870e0bdc2b7769b259d92be5108c10ffef14",
-  "notes": "حماية من انقطاع الكهرباء بعد التحديث، وتحسينات في الثبات والأمان",
-  "mirror": "files/TitanViewer_92.apk"
+  "version": 94,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/921768142",
+  "size": 529262,
+  "sha256": "5196d95b1f2940ff579f70c4b06ebd5429a7749b625cb14d47c1d3e383363dd6",
+  "notes": "دوام الشاشة: تنطفئ وتعمل في أوقات تحددها. موعد لكل جملة في الشريط المتحرك. صحة الجهاز في لوحة التحكم. تخفيف تلقائي عند الحرارة العالية حتى لا تتوقف الشاشة.",
+  "mirror": "files/TitanViewer_94.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 94,
+   "date": "2026-12-22",
+   "notes": "دوام الشاشة: تنطفئ وتعمل في أوقات تحددها. موعد لكل جملة في الشريط المتحرك. صحة الجهاز في لوحة التحكم. تخفيف تلقائي عند الحرارة العالية حتى لا تتوقف الشاشة."
+  },
   {
    "kind": "app",
    "version": 92,
@@ -129,12 +135,6 @@
    "version": 26,
    "date": "2026-12-06",
    "notes": "الإعداد من التلفزيون بالريموت: اختيار واي فاي (قائمة الشبكات ولوحة مفاتيح) أو كيبل"
-  },
-  {
-   "kind": "app",
-   "version": 25,
-   "date": "2026-12-06",
-   "notes": "تصميم جديد «غرافيت»: رمادي فحمي فخم مع زجاج خفيف للشاشة ولوحة الإدارة"
   }
  ],
  "sysupdates": [
@@ -175,5 +175,5 @@
    "mirror": "files/TITAN_Viewer_sys_T95-V1.2_to_T95-V1.3.zip"
   }
  ],
- "sig": "MEUCIDrjwySaqUygNUTkqThlJtdPCsw6iuInzsgutQBa6b72AiEA0NqxLUKg2WdROd0vWUbglPIr+uQbanIJ+VmdsZpVFHw="
+ "sig": "MEUCIDbzEt20PgxSMNQMGF6801l8Og+FKRXrLAtt8QM704O3AiEAvAGnQ902gLh3WQQH+wUflJunl2clmSKAtrgvnI85XzY="
 }
