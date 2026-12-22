@@ -38,14 +38,20 @@
   }
  ],
  "app": {
-  "version": 102,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/924114874",
+  "version": 103,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/924293716",
   "size": 529262,
-  "sha256": "cb043ccc1f70df0b180256ed768be6a15c2a98782d2f9437060d002181b14ba4",
-  "notes": "الجهاز يختار دقة الشاشة المناسبة وحده، والشريط يظهر حتى بلا إعلانات، وتحسينات في الخصوصية",
-  "mirror": "files/TitanViewer_102.apk"
+  "sha256": "791a65fffdbb1d362a77be8e3c04fcc1582208f20b0ed1ed6b88d8cb4e08a108",
+  "notes": "شعار الشركة صار صورة أو فيديو: ارفع فيديو شعارك ويتكرر على الشاشة عندما لا توجد إعلانات",
+  "mirror": "files/TitanViewer_103.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 103,
+   "date": "2026-12-23",
+   "notes": "شعار الشركة صار صورة أو فيديو: ارفع فيديو شعارك ويتكرر على الشاشة عندما لا توجد إعلانات"
+  },
   {
    "kind": "app",
    "version": 102,
@@ -129,12 +135,6 @@
    "version": 29,
    "date": "2026-12-06",
    "notes": "إصلاح خدمة النظام (كانت تتوقف)، وشاشة واي فاي/كيبل تظهر فورًا عند انقطاع الإنترنت"
-  },
-  {
-   "kind": "app",
-   "version": 28,
-   "date": "2026-12-06",
-   "notes": "أول تشغيل بعد الفورمات: شاشة اختيار فورية — واي فاي (بالريموت) أو كيبل"
   }
  ],
  "sysupdates": [
@@ -175,5 +175,5 @@
    "mirror": "files/TITAN_Viewer_sys_T95-V1.2_to_T95-V1.3.zip"
   }
  ],
- "sig": "MEUCIFV2kfO3OXI+wfKjGEQUcDWrXTg9tDKQlxFQYV3pbl8qAiEAvugsHUckgr4eB14IY8yC+bhyBtDCrmSl29dkNc44Rek="
+ "sig": "MEQCIE4e/GcRod8VV/PY2mHC0fEP4qsCUynEW5owE6vOv9MTAiArpiQ9pNjpag8Lh5CAdtm0PEFoJUgeNSTVZ3Ef6w+mEg=="
 }
