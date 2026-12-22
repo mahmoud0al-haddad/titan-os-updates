@@ -38,14 +38,20 @@
   }
  ],
  "app": {
-  "version": 95,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/922004462",
+  "version": 102,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/924114874",
   "size": 529262,
-  "sha256": "fa46a01ceff6058930ba8cb807315a26c8d982471f45eefa719df28867b5f9eb",
-  "notes": "صاحب المحل يكتب جمل الشريط بنفسه، والخانة تبدأ فارغة. يمكن مسح كل الجمل لإخفاء الشريط.",
-  "mirror": "files/TitanViewer_95.apk"
+  "sha256": "cb043ccc1f70df0b180256ed768be6a15c2a98782d2f9437060d002181b14ba4",
+  "notes": "الجهاز يختار دقة الشاشة المناسبة وحده، والشريط يظهر حتى بلا إعلانات، وتحسينات في الخصوصية",
+  "mirror": "files/TitanViewer_102.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 102,
+   "date": "2026-12-23",
+   "notes": "الجهاز يختار دقة الشاشة المناسبة وحده، والشريط يظهر حتى بلا إعلانات، وتحسينات في الخصوصية"
+  },
   {
    "kind": "app",
    "version": 95,
@@ -129,12 +135,6 @@
    "version": 28,
    "date": "2026-12-06",
    "notes": "أول تشغيل بعد الفورمات: شاشة اختيار فورية — واي فاي (بالريموت) أو كيبل"
-  },
-  {
-   "kind": "app",
-   "version": 27,
-   "date": "2026-12-06",
-   "notes": "إصلاح: شاشة الإعداد تظهر عند فصل الكيبل (كان الجهاز يظن أنه ما زال متصلًا)"
   }
  ],
  "sysupdates": [
@@ -175,5 +175,5 @@
    "mirror": "files/TITAN_Viewer_sys_T95-V1.2_to_T95-V1.3.zip"
   }
  ],
- "sig": "MEUCIGhhplSWzqO0reIi03MIPPWxjPF9B6rFxiMFXrbjhJRGAiEAgcv2+p2X7caexTXvWLCsaLrrdgJVAQAsjbqJteJtNHY="
+ "sig": "MEUCIFV2kfO3OXI+wfKjGEQUcDWrXTg9tDKQlxFQYV3pbl8qAiEAvugsHUckgr4eB14IY8yC+bhyBtDCrmSl29dkNc44Rek="
 }
