@@ -38,14 +38,20 @@
   }
  ],
  "app": {
-  "version": 91,
-  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/921116790",
+  "version": 92,
+  "file": "https://api.github.com/repos/mahmoud0al-haddad/titan-os-updates/releases/assets/921185920",
   "size": 521070,
-  "sha256": "62f4398f01f628ed81ac9da9b239f01405dd074328d7ae85890c1aa0acf9afd4",
-  "notes": "تحسينات في الثبات والأمان وقفل لوحة الجهاز المرتبط بالشركة",
-  "mirror": "files/TitanViewer_91.apk"
+  "sha256": "e4f346144822d5e0acb2f0244042870e0bdc2b7769b259d92be5108c10ffef14",
+  "notes": "حماية من انقطاع الكهرباء بعد التحديث، وتحسينات في الثبات والأمان",
+  "mirror": "files/TitanViewer_92.apk"
  },
  "history": [
+  {
+   "kind": "app",
+   "version": 92,
+   "date": "2026-12-22",
+   "notes": "حماية من انقطاع الكهرباء بعد التحديث، وتحسينات في الثبات والأمان"
+  },
   {
    "kind": "app",
    "version": 91,
@@ -129,12 +135,6 @@
    "version": 25,
    "date": "2026-12-06",
    "notes": "تصميم جديد «غرافيت»: رمادي فحمي فخم مع زجاج خفيف للشاشة ولوحة الإدارة"
-  },
-  {
-   "kind": "system",
-   "version": "V1.2",
-   "date": "2026-12-06",
-   "notes": "نظام V1.2: أول تحديث للنظام من داخله بدون ريكفري"
   }
  ],
  "sysupdates": [
@@ -175,5 +175,5 @@
    "mirror": "files/TITAN_Viewer_sys_T95-V1.2_to_T95-V1.3.zip"
   }
  ],
- "sig": "MEYCIQDCij6I2AxT/SbHdA0XhbQst9wiW15MjDvUsI3LsFPZNwIhAJhNhXZ7C8pBJL8+qEY+q3GKXYwZJ3eWvYS/D4lhUNv+"
+ "sig": "MEUCIDrjwySaqUygNUTkqThlJtdPCsw6iuInzsgutQBa6b72AiEA0NqxLUKg2WdROd0vWUbglPIr+uQbanIJ+VmdsZpVFHw="
 }
